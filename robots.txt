@@ -1,3 +1,4 @@
-# Prototype: not for indexing until launch
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://en.paulnmark.com/sitemap.xml
