@@ -1,0 +1,3 @@
+# Prototype: not for indexing until launch
+User-agent: *
+Disallow: /
