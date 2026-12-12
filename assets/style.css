@@ -612,7 +612,9 @@ body:not(.pnm-b) .bk-img .bk-badge{border-radius:0;background:#111;letter-spacin
 
 /* legibility (WCAG AA) fixes, normal mode only, 2026-12-12 */
 html:not(.pnm-fun) body:not(.pnm-b) .sec.dark .eyebrow,html:not(.pnm-fun) body:not(.pnm-b) .sec.manifesto .eyebrow,html:not(.pnm-fun) body:not(.pnm-b) .sec.dark .vmeta span{color:#cfcfcf}
-html:not(.pnm-fun) body:not(.pnm-b) .sec.dark .btn.ghost{color:#111}
+html:not(.pnm-fun) body:not(.pnm-b) .sec.dark .btn.ghost{color:#111!important}
+html:not(.pnm-fun) body:not(.pnm-b) .sec.dark .pg-card .pg-links a,html:not(.pnm-fun) body:not(.pnm-b) .sec.dark .pg-card .pg-press a,html:not(.pnm-fun) body:not(.pnm-b) .sec.dark .gl-pt a{color:#ec6236}
+html:not(.pnm-fun) body:not(.pnm-b) .pnm-fun-t .st{color:#8f6b00}
 html:not(.pnm-fun) body:not(.pnm-b) .sec.dark .pg-meta dt{color:#a3a3a3}
 html:not(.pnm-fun) body:not(.pnm-b) .ic-ko,html:not(.pnm-fun) body:not(.pnm-b) .hc-stats .stat small{color:#6b6b6b}
 html:not(.pnm-fun) body:not(.pnm-b) .lp-n{color:#8a8a8a}
