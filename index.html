@@ -72,12 +72,12 @@
 html:not(.pnm-fun) .pnm-tw{display:none!important}
 /* ===== fun-mode hero preview: "범 내려온다" tiger replaces the UFO (EN live, tiger only, 2026-12-12) ===== */
 html.pnm-fun.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .hc-top::after{display:none!important;content:none!important}
-html.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .hc-top{display:grid;grid-template-columns:minmax(0,1fr) auto;--tx:max(28px,calc((100vw - 1200px)/2 + 28px));grid-template-rows:1fr auto auto auto 1fr;column-gap:28px;align-items:start;position:relative;margin-bottom:40px;min-height:calc(min(46vw,(100vh - 113px) * 0.8170) * 1.2240)}
+html.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .hc-top{display:grid;grid-template-columns:minmax(0,1fr) auto;--tx:max(28px,calc((100vw - 1200px)/2 + 28px));grid-template-rows:1fr auto auto auto 1fr;column-gap:28px;align-items:start;position:relative;margin-bottom:40px;--pnm-tw:min(46vw,calc((100vh - 113px) * 0.8170),calc(min(100vw - 72px,1144px) - 28px - 4.9 * clamp(52px,6.6vw,98px)));min-height:calc(var(--pnm-tw) * 1.2240)}
 html.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .hc-top>.eyebrow{grid-column:1;grid-row:2}
 html.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .hc-top>.hc-ko{grid-column:1;grid-row:3;justify-self:start}
 html.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .hc-top>.hc-d{grid-column:1;grid-row:4}
 html.pnm-fun.pnm-fun.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .hc-d{font-size:clamp(52px,6.6vw,98px)!important}
-html.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .hc-top>.pnm-tw{grid-column:2;grid-row:1 / -1;align-self:center;justify-self:end;display:block;width:min(46vw,calc((100vh - 113px) * 0.8170));height:auto;max-width:none;margin-right:0;border-radius:0!important;pointer-events:none;animation:pnmTigerIn .9s cubic-bezier(.2,.7,.2,1) .15s both}
+html.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .hc-top>.pnm-tw{grid-column:2;grid-row:1 / -1;align-self:center;justify-self:end;display:block;width:var(--pnm-tw);height:auto;max-width:none;margin-right:0;border-radius:0!important;pointer-events:none;animation:pnmTigerIn .9s cubic-bezier(.2,.7,.2,1) .15s both}
 @keyframes pnmTigerIn{from{transform:translateY(-12px);opacity:0}to{transform:none;opacity:1}}
 @media (max-width:760px){
  html.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .hc-top{grid-template-columns:minmax(0,1fr);grid-template-rows:none;margin-bottom:28px}
@@ -93,6 +93,10 @@ html.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .pnm-tw>.pnm-t
 html.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .hero{overflow-x:clip}
 html.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .pnm-tw>.pnm-sp{position:absolute;right:95.33%;top:0;width:46.56%;height:auto;max-width:none;z-index:0;pointer-events:none;border-radius:0!important;}
 html.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .hc-top>.eyebrow,html.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .hc-top>.hc-ko,html.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .hc-top>.hc-d{position:relative;z-index:1}
+
+/* keep "SUCCESS" on one line: tiger width capped so the title column always fits (2026-12-12) */
+html.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .hc-d{overflow-wrap:normal!important;word-break:keep-all!important;hyphens:none}
+html.pnm-fun.pnm-fun.pnm-whole :is(.pnm-root,html.pnm-whole>body) .hc-d em{white-space:nowrap}
 </style>
 <style id="home-channels">.studio .pnm-channels{margin-top:56px;padding-top:32px;border-top:1px solid rgba(255,255,255,.25)}.studio .pnm-channels .eyebrow{color:#E8552A}.studio .pnm-channels>h3{font-size:26px;margin:10px 0 22px;color:#fff}.pnm-chg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.pnm-chc{border:1px solid rgba(255,255,255,.3);padding:22px;min-width:0}.pnm-chc small{display:block;color:#bdbdbd;font-size:13px}.pnm-chc h4{font-size:20px;margin:6px 0 14px;color:#fff;overflow-wrap:break-word}.pnm-chc a{color:#fff;text-decoration:underline}@media (max-width:980px){.pnm-chg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:600px){.pnm-chg{grid-template-columns:1fr}}html.pnm-fun.pnm-fun.pnm-fun .studio .pnm-channels .eyebrow{color:#FFD91A!important}html.pnm-fun.pnm-fun.pnm-fun .studio .pnm-channels,html.pnm-fun.pnm-fun.pnm-fun .pnm-chc{border-color:rgba(255,255,255,.5)!important}html.pnm-fun.pnm-fun.pnm-fun .pnm-chc small{color:#ffe9e6!important}</style>
 <style id="home-mobile-min">
