@@ -618,3 +618,14 @@ html:not(.pnm-fun) body:not(.pnm-b) .pnm-fun-t .st{color:#8f6b00}
 html:not(.pnm-fun) body:not(.pnm-b) .sec.dark .pg-meta dt{color:#a3a3a3}
 html:not(.pnm-fun) body:not(.pnm-b) .ic-ko,html:not(.pnm-fun) body:not(.pnm-b) .hc-stats .stat small{color:#6b6b6b}
 html:not(.pnm-fun) body:not(.pnm-b) .lp-n{color:#8a8a8a}
+
+/* EN contact inquiry form (from preview) */
+.ct-status{font-size:15px;margin:4px 0 0}
+.ct-status:empty{display:none}
+.ct-inquiry{display:grid;gap:10px;margin-top:22px}
+.ct-inquiry label{font-size:14px;font-weight:700;margin-top:4px}
+.ct-inquiry input,.ct-inquiry textarea{width:100%;box-sizing:border-box;border:1px solid var(--line);background:#fff;color:#111;padding:12px 14px;font:inherit;font-size:15px}
+.ct-inquiry textarea{resize:vertical;min-height:120px}
+.ct-inquiry input:focus-visible,.ct-inquiry textarea:focus-visible{outline:2px solid #B82020;outline-offset:2px}
+.ct-inquiry .ct-privacy{font-size:13px;line-height:1.5;color:var(--mute);margin:8px 0}
+.ct-inquiry button{border:0;cursor:pointer}

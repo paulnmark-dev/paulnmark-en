@@ -1,8 +1,5 @@
 /* Paul&Mark EN analytics (GA4) 2026-12-12. No personal data: no form values, emails, phone numbers or names of visitors are sent. */
-(function(){var s=document.currentScript,ID=(s&&s.getAttribute('data-ga'))||window.PNM_GA_ID;if(!ID||!/^G-[A-Z0-9]+$/.test(ID))return;
-window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.gtag=gtag;
-var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(g);
-gtag('js',new Date());gtag('config',ID,{allow_google_signals:false,allow_ad_personalization_signals:false});
+(function(){if(typeof window.gtag!=='function')return;var gtag=window.gtag;
 var page=location.pathname.replace(/^\//,'')||'index.html';
 function secName(el){var s=el&&el.closest('section,footer,header');if(!s)return 'page';if(s.tagName==='FOOTER')return 'footer';if(s.tagName==='HEADER')return 'header';var h=s.id||((s.querySelector('h1,h2,.eyebrow')||{}).textContent||'').trim();return (h||s.className||'section').toString().slice(0,60);}
 function ev(n,p){try{gtag('event',n,p)}catch(e){}}
